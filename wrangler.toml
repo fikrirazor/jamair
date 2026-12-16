@@ -1,0 +1,8 @@
+# Konfigurasi deploy situs statis JAMAIR ke Cloudflare Workers (static assets).
+# URL hasil deploy: https://jamair.fikrirozan18.workers.dev/
+name = "jamair"
+compatibility_date = "2025-04-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
