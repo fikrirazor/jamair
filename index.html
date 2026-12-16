@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAMAIR — Game &amp; App Developer</title>
+  <meta name="description" content="JAMAIR — pengembang Pengalaman Memasak (Godot 4.7) dan aplikasi pkebun. Game dev, Flutter, dan alat untuk petani.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="images/jamairgames.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/jamairgames.png" alt="Logo JAMAIRGAMES">
+    JAMAIR
+  </a>
+  <nav class="site-nav">
+    <a href="#pengalaman-memasak">Pengalaman Memasak</a>
+    <a href="#pkebun">pkebun</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <img class="avatar" src="images/jamairgames.png" alt="JAMAIRGAMES">
+    <h1>Halo, saya JAMAIR</h1>
+    <p class="typing-line">
+      <span data-typing="Game Developer|Flutter Developer|Pembuat Aplikasi &amp; Alat">Game Developer</span><span class="cursor">|</span>
+    </p>
+    <p class="lead">
+      Saya membuat game dan aplikasi — dari simulasi memasak di Godot sampai
+      aplikasi pencatatan kebun untuk petani. Jelajahi karya-karyanya di bawah.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#pengalaman-memasak">Lihat Game Saya</a>
+      <a class="btn btn-ghost" href="#pkebun">Lihat Aplikasi pkebun</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pengalaman-memasak">
+  <div class="wrap">
+    <h2>Pengalaman Memasak</h2>
+    <p class="subtitle">Game simulasi memasak 2D — versi Godot 4.7, pengembangan terbaru di PC saya.</p>
+
+    <div class="frame-card">
+      <article class="card">
+        <img class="shot" src="images/pengalaman-memasak.png" alt="Tangkapan layar game Pengalaman Memasak">
+        <div>
+          <span class="num-badge">1</span>
+          <h3>Pengalaman Memasak : Martabak Cooking Game</h3>
+          <p class="year">Godot 4.7 · pengembangan terbaru (2026)</p>
+          <p>
+            Game simulasi memasak 2D dengan desain game yang lengkap sampai
+            diterbitkan ke Play Store. Pemain memasak pesanan, mengejar skor,
+            dan berpacu dengan waktu.
+          </p>
+          <ul>
+            <li>Menulis <strong>Game Design Document (GDD)</strong> — tema, gameplay loop, dan kurva kesulitan.</li>
+            <li>Membangun mekanik <strong>GDScript di Godot 4.7</strong>: sistem memasak, antrean pesanan, skor, dan simulasi waktu.</li>
+            <li>Membuat aset, sprite, dan alur UI langsung di dalam engine.</li>
+            <li>Export &amp; publish prototipe ke <strong>Google Play Store</strong> untuk Android.</li>
+          </ul>
+          <div class="pills">
+            <span class="pill hot">Godot Engine 4.7</span>
+            <span class="pill">GDScript</span>
+            <span class="pill">Game Design</span>
+            <span class="pill">Android</span>
+            <span class="pill">Play Store</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=jamairgames.pengalamanmemasak" target="_blank" rel="noopener">Mainkan di Play Store</a>
+            <img src="images/pengalaman-memasak-icon.png" alt="Ikon Pengalaman Memasak" style="width:48px;height:48px;border-radius:10px;">
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="pkebun">
+  <div class="wrap">
+    <h2>pkebun</h2>
+    <p class="subtitle">Aplikasi Flutter untuk pencatatan kebun — tanaman, batch pupuk JADAM, panen, inventaris, dan laporan.</p>
+
+    <div class="frame-card">
+      <article class="card">
+        <img class="shot" src="images/jamairgames.png" alt="pkebun — aplikasi catatan kebun">
+        <div>
+          <span class="num-badge">2</span>
+          <h3>pkebun : Aplikasi Catatan Kebun</h3>
+          <p class="year">Flutter · Android</p>
+          <p>
+            Alat pencatatan kebun dan kalkulator pendukung: katalog tanaman,
+            kalkulator pupuk JADAM dan NPK, kalender tugas, inventaris, sampai
+            laporan hasil panen. Data tersimpan lokal di perangkat, dengan
+            sinkronisasi Google Sheets opsional.
+          </p>
+          <div class="pills">
+            <span class="pill hot">Flutter</span>
+            <span class="pill">Drift / SQLite</span>
+            <span class="pill">Riverpod</span>
+            <span class="pill">Google Sheets</span>
+            <span class="pill">AdMob</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-dark" href="privacy-policy.html">Kebijakan Privasi</a>
+            <a class="btn btn-ghost" style="border-color:#28282e;color:#28282e;" href="terms-and-conditions.html">Syarat &amp; Ketentuan</a>
+            <a class="btn btn-dark" href="https://github.com/fikrirazor/toporganik" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-links">
+    <a href="#pengalaman-memasak">Pengalaman Memasak</a>
+    <a href="#pkebun">pkebun</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-and-conditions.html">Terms</a>
+    <a href="https://github.com/fikrirazor/toporganik" target="_blank" rel="noopener">GitHub pkebun</a>
+  </div>
+  <p>&copy; 2026 JAMAIR. Dibuat dengan HTML statis — sama seperti halaman ini, tanpa framework berat.</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

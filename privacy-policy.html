@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi pkebun — JAMAIR</title>
+  <meta name="description" content="Kebijakan Privasi aplikasi pkebun: data lokal di perangkat, Google Sheets opsional, lokasi untuk cuaca, AdMob dengan UMP.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="images/jamairgames.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/jamairgames.png" alt="Logo JAMAIRGAMES">
+    JAMAIR
+  </a>
+  <nav class="site-nav">
+    <a href="index.html#pengalaman-memasak">Pengalaman Memasak</a>
+    <a href="index.html#pkebun">pkebun</a>
+    <a href="terms-and-conditions.html">Syarat &amp; Ketentuan</a>
+  </nav>
+</header>
+
+<main class="legal">
+  <div class="sheet">
+    <a class="back-link" href="index.html">&larr; Kembali ke Beranda</a>
+    <h1>Kebijakan Privasi pkebun</h1>
+    <p class="updated">Terakhir diperbarui: 16 Desember 2026</p>
+
+    <h2>Ringkas</h2>
+    <p>pkebun tidak memiliki sistem akun dan tidak memiliki server sendiri.</p>
+    <ul>
+      <li><strong>Data di perangkat Anda</strong> — catatan kebun, pengaturan, metadata foto, dan antrean sinkronisasi disimpan dalam basis data SQLite lokal. Mencopot pemasangan aplikasi menghapus data lokal ini.</li>
+      <li><strong>Google Sheets (opsional)</strong> — Google Sign-In hanya digunakan setelah Anda memilih Google Sheets di Pengaturan. Akses dibatasi pada spreadsheet dan berkas yang dibuat pkebun (cakupan <code>spreadsheets</code> dan <code>drive.file</code>). Spreadsheet dan foto tersinkron berada di Google Drive Anda. Token masuk disimpan di penyimpanan aman perangkat.</li>
+      <li><strong>Lokasi dan cuaca</strong> — lokasi hanya diminta saat Anda mengetuk fitur cuaca dengan akurasi perkiraan (coarse). Latitude/longitude dikirim ke Open-Meteo (<code>api.open-meteo.com</code>) untuk prakiraan. Lokasi tidak disimpan pkebun dan tidak digunakan untuk periklanan.</li>
+      <li><strong>Foto</strong> — foto tanaman tetap di perangkat, atau di Google Drive saat sinkronisasi Sheets terhubung. Foto hanya disimpan ke galeri saat Anda mengetuk Simpan.</li>
+      <li><strong>Periklanan</strong> — iklan oleh Google AdMob; persetujuan diminta melalui UMP Google sebelum iklan ditampilkan bila diwajibkan, dan pilihan dapat diubah kapan saja. AdMob dapat menggunakan pengidentifikasi iklan sesuai kebijakan Google.</li>
+      <li><strong>Notifikasi dan pembelian</strong> — pengingat adalah notifikasi lokal. Pembelian Pro/donasi diproses Play Store / App Store; pkebun hanya menyimpan status Pro aktif di perangkat ini.</li>
+    </ul>
+
+    <h2>Menghapus data Anda</h2>
+    <p>
+      Tidak ada akun pkebun yang bisa dihapus. Untuk menghapus data tersinkron:
+      putuskan Google Sheets (Pengaturan &rarr; Sumber Data), lalu hapus spreadsheet
+      dan berkas buatan pkebun dari Google Drive Anda. Untuk menghapus data
+      lokal: ekspor bila perlu, lalu copot pemasangan aplikasi.
+    </p>
+
+    <h2>Kontak</h2>
+    <p><a href="https://github.com/fikrirazor/toporganik" target="_blank" rel="noopener">https://github.com/fikrirazor/toporganik</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-links">
+    <a href="index.html">Beranda</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-and-conditions.html">Terms</a>
+  </div>
+  <p>&copy; 2026 JAMAIR — pkebun</p>
+</footer>
+
+</body>
+</html>
