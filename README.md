@@ -26,9 +26,9 @@ images/                     Screenshot Pengalaman Memasak, ikon game, logo JAMAI
    - Terms: `https://jamair.github.io/terms-and-conditions.html`
 5. Masukkan URL Privacy di **Play Console** (App content → Privacy policy)
    dan samakan isinya dengan teks in-app `LegalPage`
-   (repo `toporganik`: `lib/features/legal/legal_page.dart`).
+   (repo `pkebun`: `lib/features/legal/legal_page.dart`).
 
 Catatan: repo sumber teks legal adalah
 `D:\01_Aktif\01_Koding\App\toporganik\docs\privacy-policy.md` dan
 `terms-and-conditions.md`. Kalau teks berubah, perbarui kedua tempat
-(halaman ini + dokumen di repo toporganik + teks in-app).
+(halaman ini + dokumen di repo pkebun + teks in-app).
