@@ -28,8 +28,8 @@
       s.y -= s.speed;
       if (s.y < -2) { s.y = canvas.height + 2; s.x = Math.random() * canvas.width; }
       var tw = 0.45 + 0.55 * Math.abs(Math.sin(t / 900 + s.phase));
-      ctx.globalAlpha = tw;
-      ctx.fillStyle = "#fff7e4";
+      ctx.globalAlpha = tw * 0.55;
+      ctx.fillStyle = "#8a7a52";
       ctx.beginPath();
       ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
       ctx.fill();
